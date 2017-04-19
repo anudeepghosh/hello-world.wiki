@@ -41,7 +41,7 @@ As rightly said by __John F.Kennedy__ (35th U.S. President)
  [[Media:Quarks.UseCaseDescription7.jpg|Use Case Description 7]]  
  [[Media:Quarks.UseCaseDescription8.jpg|Use Case Description 8]]  
   
- [[Quarks:Use Case Description| View all ]]
+ [View all](Use-Case-Description)
 
 # Software Requirement Specification  
  [[Media:Quarks.SRS.pdf|Software Requirement Specifications]]

@@ -32,7 +32,7 @@ As rightly said by __John F.Kennedy__ (35th U.S. President)
 
 # Use Case Description  
 
- [[Media:Quarks.UseCaseDescription1.jpg|Use Case Description 1]]  
+ [Use Case Description 1](Media:Quarks.UseCaseDescription1.jpg)  
  [[Media:Quarks.UseCaseDescription2.jpg|Use Case Description 2]]  
  [[Media:Quarks.UseCaseDescription3.jpg|Use Case Description 3]]  
  [[Media:Quarks.UseCaseDescription4.jpg|Use Case Description 4]]  

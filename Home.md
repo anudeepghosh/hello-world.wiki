@@ -73,23 +73,23 @@ As rightly said by __John F.Kennedy__ (35th U.S. President)
 
 # Project Plan  
 
-'''Work Breakdown Structure'''  
-[[File:Quarks.WBS.jpg]]  
+__Work Breakdown Structure__  
+![WBS](http://23.236.147.19/wiki/images/c/c3/Quarks.WBS.jpg)  
 
 
-  [[Media:Quarks.GantChart.pdf|Gantt Chart]]  
+  [Gantt Chart](http://23.236.147.19/wiki/images/6/6c/Quarks.GantChart.pdf)  
 
-  [[Media:Quarks.Network.pdf|Project Network]]  
+  [Project Network](http://23.236.147.19/wiki/images/9/9c/Quarks.Network.pdf)  
 
 
 
-'''Milestones'''
+__Milestones__
 
-''Release v0.1:'' May 2, 2017
+*Release v0.1:* May 2, 2017
 
-''Release v0.2:'' May 10, 2017
+*Release v0.2:* May 10, 2017
 
-''Project Completion:'' May 13, 2017
+*Project Completion:* May 13, 2017
 
 # Quality Assurance Plan  
  

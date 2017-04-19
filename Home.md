@@ -1,7 +1,7 @@
 # About the Team  
 Group of six B.Tech Final Year Students from ''Institute of Engineering & Management, Kolkata'' with an aim to provide a Helping hand to the Society.
 
-As rightly said by John F.Kennedy (35th U.S. President) -  
+As rightly said by __John F.Kennedy__ (35th U.S. President)   
 >*If a free society cannot help the many who are poor, it cannot save the few who are rich.*
 
 * __*Project Manager*__ : Ashish Kumar Sarkar  

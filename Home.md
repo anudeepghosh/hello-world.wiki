@@ -32,22 +32,22 @@ As rightly said by __John F.Kennedy__ (35th U.S. President)
 
 # Use Case Description  
 
- [Use Case Description 1](Media:Quarks.UseCaseDescription1.jpg)  
- [[Media:Quarks.UseCaseDescription2.jpg|Use Case Description 2]]  
- [[Media:Quarks.UseCaseDescription3.jpg|Use Case Description 3]]  
- [[Media:Quarks.UseCaseDescription4.jpg|Use Case Description 4]]  
- [[Media:Quarks.UseCaseDescription5.jpg|Use Case Description 5]]  
- [[Media:Quarks.UseCaseDescription6.jpg|Use Case Description 6]]  
- [[Media:Quarks.UseCaseDescription7.jpg|Use Case Description 7]]  
- [[Media:Quarks.UseCaseDescription8.jpg|Use Case Description 8]]  
+ [Use Case Description 1](http://23.236.147.19/wiki/images/2/2f/Quarks.UseCaseDescription1.jpg)  
+ [Use Case Description 2](http://23.236.147.19/wiki/images/d/d7/Quarks.UseCaseDescription2.jpg)  
+ [Use Case Description 3](http://23.236.147.19/wiki/images/1/11/Quarks.UseCaseDescription3.jpg)  
+ [Use Case Description 4](http://23.236.147.19/wiki/images/4/42/Quarks.UseCaseDescription4.jpg)  
+ [Use Case Description 5](http://23.236.147.19/wiki/images/c/c3/Quarks.UseCaseDescription5.jpg)  
+ [Use Case Description 6](http://23.236.147.19/wiki/images/7/7a/Quarks.UseCaseDescription6.jpg)  
+ [Use Case Description 7](http://23.236.147.19/wiki/images/3/36/Quarks.UseCaseDescription7.jpg)  
+ [Use Case Description 8](http://23.236.147.19/wiki/images/b/bf/Quarks.UseCaseDescription8.jpg)  
   
  [View all](Use-Case-Description)
 
 # Software Requirement Specification  
- [[Media:Quarks.SRS.pdf|Software Requirement Specifications]]
+ [Software Requirement Specifications](http://23.236.147.19/wiki/images/f/f5/Quarks.SRS.pdf)
 
 # Class Diagram  
- [[Media:Quarks.ClassDiagram.jpg|Class Diagram]]
+ [Class Diagram](http://23.236.147.19/wiki/images/b/bc/Quarks.ClassDiagram.jpg)  
 
 # Database Design  
  [[Media:Quarks.ER.jpg|Entity Relationship Diagram]]

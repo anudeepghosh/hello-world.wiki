@@ -3,15 +3,15 @@ Group of six B.Tech Final Year Students from ''Institute of Engineering & Manage
 
 As rightly said by John F.Kennedy (35th U.S. President) - > *If a free society cannot help the many who are poor, it cannot save the few who are rich.*
 
-* *Project Manager* : Ashish Kumar Sarkar  
-* *Quality Manager* : Pooja Ganguly  
-* *Quality Engineer* : Bhaskar Tejaswi  
-* *Lead Developer* : Anudeep Ghosh  
-* *Developer* : Debanjana Kar  
-* *Developer* : Harshit Kandhway  
+* __*Project Manager*__ : Ashish Kumar Sarkar  
+* __*Quality Manager*__ : Pooja Ganguly  
+* __*Quality Engineer*__ : Bhaskar Tejaswi  
+* __*Lead Developer*__ : Anudeep Ghosh  
+* __*Developer*__ : Debanjana Kar  
+* __*Developer*__ : Harshit Kandhway  
 
 # Problem Analysis Video  
- [https://www.youtube.com/watch?v=vft9PbALW_Y&cc_load_policy=1&feature=youtu.be| Problem Analysis Video]
+ <https://www.youtube.com/watch?v=vft9PbALW_Y&cc_load_policy=1&feature=youtu.be| Problem Analysis Video>
 
 # Problem Statement
 

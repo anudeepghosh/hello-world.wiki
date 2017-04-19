@@ -13,7 +13,7 @@ As rightly said by __John F.Kennedy__ (35th U.S. President)
 
 # Problem Analysis Video  
 
-<https://www.youtube.com/watch?v=vft9PbALW_Y&cc_load_policy=1&feature=youtu.be | Problem Analysis Video>
+[Problem Analysis Video](https://www.youtube.com/watch?v=vft9PbALW_Y&cc_load_policy=1&feature=youtu.be)
 
 # Problem Statement
 

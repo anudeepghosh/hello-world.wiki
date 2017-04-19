@@ -1,14 +1,14 @@
 # About the Team  
 Group of six B.Tech Final Year Students from ''Institute of Engineering & Management, Kolkata'' with an aim to provide a Helping hand to the Society.
 
-As rightly said by John F.Kennedy (35th U.S. President) - ''"If a free society cannot help the many who are poor, it cannot save the few who are rich."''
+As rightly said by John F.Kennedy (35th U.S. President) - > *If a free society cannot help the many who are poor, it cannot save the few who are rich.*
 
-*'''Project Manager''' : Ashish Kumar Sarkar  
-*'''Quality Manager''' : Pooja Ganguly  
-*'''Quality Engineer''' : Bhaskar Tejaswi  
-*'''Lead Developer''' : Anudeep Ghosh  
-*'''Developer''' : Debanjana Kar  
-*'''Developer''' : Harshit Kandhway  
+* *Project Manager* : Ashish Kumar Sarkar  
+* *Quality Manager* : Pooja Ganguly  
+* *Quality Engineer* : Bhaskar Tejaswi  
+* *Lead Developer* : Anudeep Ghosh  
+* *Developer* : Debanjana Kar  
+* *Developer* : Harshit Kandhway  
 
 # Problem Analysis Video  
  [https://www.youtube.com/watch?v=vft9PbALW_Y&cc_load_policy=1&feature=youtu.be| Problem Analysis Video]

@@ -28,7 +28,7 @@ As rightly said by __John F.Kennedy__ (35th U.S. President)
 * This would save their expenditure of purchase, and the only thing they would have to pay for is transportation.
 
 # Use Case Diagram  
- [[File:Quarks.UseCaseDiagram.jpg|center]]
+![use case diagram](http://23.236.147.19/wiki/images/d/de/Quarks.UseCaseDiagram.jpg)
 
 # Use Case Description  
 

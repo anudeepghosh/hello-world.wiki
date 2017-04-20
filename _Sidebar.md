@@ -5,11 +5,11 @@ __[Problem Statement]()__
 __[Solution Statement]()__  
 __[Use Case Diagram]()__  
 __[Use Case Description]()__  
-__[Software Requirement Specification]()__  
-__[Class Diagram]()__  
-__[Database Design]()__  
-__[Table Structure]()__  
-__[Sequence Diagram](#Sequence-Diagram)__  
-__[Project Plan](#Project-Plan)__  
-__[Quality Assurance Plan](#Quality-Assurance-Plan)__  
-__[Minutes of Meeting](#Minutes-of-Meeting)__  
+__[Software Requirement Specification](software-requirement-specification)__  
+__[Class Diagram](class-design)__  
+__[Database Design](database-design)__  
+__[Table Structure](table-structure)__  
+__[Sequence Diagram](#sequence-siagram)__  
+__[Project Plan](#project-plan)__  
+__[Quality Assurance Plan](#quality-assurance-plan)__  
+__[Minutes of Meeting](#minutes-of-meeting)__  

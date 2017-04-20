@@ -9,7 +9,7 @@ __[Software Requirement Specification]()__
 __[Class Diagram]()__  
 __[Database Design]()__  
 __[Table Structure]()__  
-__[Sequence Diagram]()__  
-__[Project Plan](Project-Plan)__  
-__[Quality Assurance Plan](Quality-Assurance-Plan)__  
-__[Minutes of Meeting](Minutes-of-Meeting)__  
+__[Sequence Diagram](#Sequence-Diagram)__  
+__[Project Plan](#Project-Plan)__  
+__[Quality Assurance Plan](#Quality-Assurance-Plan)__  
+__[Minutes of Meeting](#Minutes-of-Meeting)__  
